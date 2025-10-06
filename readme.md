@@ -287,9 +287,7 @@ copies or substantial portions of the Software.
 ## 👨‍💻 Author
 
 **Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Portfolio: [yourportfolio.com](https://yourportfolio.com)
-- LinkedIn: [Your LinkedIn](https://linkedin.com/in/yourprofile)
+- GitHub: [@Jaykins1](https://github.com/Jaykins1)
 
 ## 🙏 Acknowledgments
 
@@ -313,3 +311,4 @@ copies or substantial portions of the Software.
 
 
 *This project demonstrates modern web development skills and is perfect for showcasing front-end development capabilities to potential employers.*
+
