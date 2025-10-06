@@ -75,7 +75,7 @@ currency-converter/
 
 1. **Clone or Download** the project files
    ```bash
-   git clone
+   git clone: https://github.com/Jaykins1/currency-converter-.git
    ```
    Or download as ZIP and extract
 
@@ -310,5 +310,6 @@ copies or substantial portions of the Software.
 ---
 
 **Built with ❤️ for learning and portfolio development**
+
 
 *This project demonstrates modern web development skills and is perfect for showcasing front-end development capabilities to potential employers.*
